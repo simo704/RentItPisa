@@ -1,5 +1,5 @@
 # RentItPisa
-Vorrei realizzare un sito di affitto oggetti, nel mio caso specifico a Pisa, ma ha sempre margini di miglioramento.
+Vorrei realizzare un sito di affitto oggetti, nel mio caso specifico a Pisa, ma ha sempre margini di espansione.
 Per esempio: sei uno studente fuori sede e hai bisogno di un trapano? Sarebbe un enorme spreco di soldi comprarlo per usarlo due volte, e portarlo dalla Sicilia insieme al pacco da giù della nonna sarebbe poco pratico.
 Ti converebbe affittarlo, per un solo giorno, da qualcuno della tua stessa città, grazie ad un servizio porta a porta, sia per il ritiro che per la consegna offerto da me medisimo.
 L'inspirazione è ovviamente Americana, in speciale facendo riferimento al già affermatissimo buisness di Fat Llama.
